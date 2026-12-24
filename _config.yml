@@ -1,3 +1,30 @@
-theme: jekyll-theme-minimal
-title: Atnarp's homepage
-description: Bookmark this to keep an eye on my project updates!
+# Jekyll configuration for Pranta Das's portfolio
+title: "Pranta Das | Cloud & Systems Professional"
+description: "Cloud infrastructure, virtualization, distributed storage, Linux systems, and control engineering."
+url: ""
+baseurl: ""
+lang: en
+timezone: Asia/Dhaka
+
+# GitHub Pages compatible theme configuration
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Keep generated and source assets available
+include:
+  - assets
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - "*.zip"
+
+# Optional social metadata
+author:
+  name: "Pranta Das"
+  email: "prantadas.ruet@gmail.com"
+
+# Set to true to enable a future blog section
+show_excerpts: true
